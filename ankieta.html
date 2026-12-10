@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="author" content="Filip Markiewicz">
+  <meta name="description" content="Ankieta o ulubionym samochodzie.">
+  <meta name="keywords" content="ankieta, ulubiony samochód, marka, silnik">
+  <title>Ankieta - 7 cudów prawdziwej motoryzacji</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header id="gora">
+  <div class="gorny-pasek">
+    <a href="index.html" class="logo">
+      <div class="auto">
+        <div class="dach"></div>
+        <div class="karoseria"></div>
+        <div class="kolo kolo-tyl"></div>
+        <div class="kolo kolo-przod"></div>
+      </div>
+      <div class="logo-tekst">7 cudów motoryzacji<span>tych prawdziwych</span></div>
+    </a>
+    <button class="przycisk-menu" onclick="pokazMenu()">Menu</button>
+    <nav>
+      <ul id="menu-lista">
+        <li><a href="index.html">Strona główna</a></li>
+        <li><a href="maluch.html">Maluch</a></li>
+        <li><a href="multipla.html">Multipla</a></li>
+        <li><a href="cinquecento.html">Cinquecento</a></li>
+        <li><a href="peel-p50.html">Peel P50</a></li>
+        <li><a href="morgan.html">Morgan</a></li>
+        <li><a href="miata.html">Miata</a></li>
+        <li><a href="espace-f1.html">Espace F1</a></li>
+        <li><a href="galeria.html">Galeria</a></li>
+        <li><a href="ankieta.html" class="aktywny">Ankieta</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main class="kontener">
+  <div class="ramka">
+    <h1>Ankieta - Twoje ulubione auto</h1>
+    <p class="srodek">Odpowiedz na kilka pytań. Zajmie to mniej niż minutę!</p>
+
+    <form onsubmit="return wyslijAnkiete()">
+
+      <fieldset>
+        <legend>O Tobie</legend>
+        <label for="imie">Imię:</label>
+        <input type="text" id="imie" name="imie" placeholder="np. Janek" required>
+
+        <label for="wiek">Wiek:</label>
+        <select id="wiek" name="wiek">
+          <option value="do18">poniżej 18 lat</option>
+          <option value="18-25">18-25 lat</option>
+          <option value="26-40">26-40 lat</option>
+          <option value="41-60">41-60 lat</option>
+          <option value="60+">powyżej 60 lat</option>
+        </select>
+
+        <label for="ile-aut">Ile samochodów miałeś/aś do tej pory?</label>
+        <input type="number" id="ile-aut" name="ile-aut" min="0" max="100" value="0">
+      </fieldset>
+
+      <fieldset>
+        <legend>Ulubiony układ silnika</legend>
+        <label><input type="radio" name="silnik" value="przod" checked> Silnik z przodu</label>
+        <label><input type="radio" name="silnik" value="srodek"> Silnik centralny (w środku)</label>
+        <label><input type="radio" name="silnik" value="tyl"> Silnik z tyłu (jak w Maluchu)</label>
+        <label><input type="radio" name="silnik" value="obojetnie"> Nie ma znaczenia</label>
+      </fieldset>
+
+      <fieldset>
+        <legend>Ulubione auto i marka</legend>
+        <label for="auto">Ulubiony samochód (wybierz z podpowiedzi lub wpisz własny):</label>
+        <input type="text" id="auto" name="auto" list="podpowiedzi" placeholder="zacznij pisać...">
+        <datalist id="podpowiedzi">
+          <option value="Polski Fiat 126p Maluch">
+          <option value="Fiat Multipla">
+          <option value="Fiat Cinquecento">
+          <option value="Peel P50">
+          <option value="Morgan 3 Wheeler">
+          <option value="Mazda MX-5 Miata">
+          <option value="Renault Espace F1">
+          <option value="Volkswagen Garbus">
+          <option value="Mini Cooper">
+          <option value="Syrena 105">
+        </datalist>
+
+        <label for="marka">Ulubiona marka:</label>
+        <select id="marka" name="marka" onchange="sprawdzMarke()">
+          <option value="audi">Audi</option>
+          <option value="bmw">BMW</option>
+          <option value="fiat">Fiat</option>
+          <option value="ford">Ford</option>
+          <option value="honda">Honda</option>
+          <option value="mazda">Mazda</option>
+          <option value="mercedes">Mercedes-Benz</option>
+          <option value="opel">Opel</option>
+          <option value="peugeot">Peugeot</option>
+          <option value="renault">Renault</option>
+          <option value="skoda">Škoda</option>
+          <option value="toyota">Toyota</option>
+          <option value="volkswagen">Volkswagen</option>
+          <option value="inna">Inna (wpisz poniżej)</option>
+        </select>
+
+        <label for="inna-marka">Inna marka:</label>
+        <input type="text" id="inna-marka" name="inna-marka" placeholder="np. Morgan" disabled>
+      </fieldset>
+
+      <fieldset>
+        <legend>Ulubiona epoka motoryzacji (możesz zaznaczyć kilka)</legend>
+        <label><input type="checkbox" name="epoka" value="przedwojenna"> Przed 1945</label>
+        <label><input type="checkbox" name="epoka" value="50-60"> Lata 50. i 60.</label>
+        <label><input type="checkbox" name="epoka" value="70-80"> Lata 70. i 80.</label>
+        <label><input type="checkbox" name="epoka" value="90-00"> Lata 90. i 2000.</label>
+        <label><input type="checkbox" name="epoka" value="nowe"> Współczesne auta</label>
+      </fieldset>
+
+      <div class="przyciski">
+        <input type="submit" value="Wyślij" class="guzik">
+        <input type="reset" value="Wyczyść" class="guzik">
+      </div>
+    </form>
+  </div>
+</main>
+
+<footer>
+  <p>Filip Markiewicz 2tb | "7 cudów prawdziwej motoryzacji"</p>
+</footer>
+
+<script src="skrypt.js"></script>
+</body>
+</html>

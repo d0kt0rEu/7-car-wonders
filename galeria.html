@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="author" content="Filip Markiewicz">
+  <meta name="description" content="Galeria zdjęć siedmiu cudów motoryzacji.">
+  <meta name="keywords" content="galeria, zdjęcia samochodów, Maluch, Multipla, Peel P50">
+  <title>Galeria - 7 cudów prawdziwej motoryzacji</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header id="gora">
+  <div class="gorny-pasek">
+    <a href="index.html" class="logo">
+      <div class="auto">
+        <div class="dach"></div>
+        <div class="karoseria"></div>
+        <div class="kolo kolo-tyl"></div>
+        <div class="kolo kolo-przod"></div>
+      </div>
+      <div class="logo-tekst">7 cudów motoryzacji<span>tych prawdziwych</span></div>
+    </a>
+    <button class="przycisk-menu" onclick="pokazMenu()">Menu</button>
+    <nav>
+      <ul id="menu-lista">
+        <li><a href="index.html">Strona główna</a></li>
+        <li><a href="maluch.html">Maluch</a></li>
+        <li><a href="multipla.html">Multipla</a></li>
+        <li><a href="cinquecento.html">Cinquecento</a></li>
+        <li><a href="peel-p50.html">Peel P50</a></li>
+        <li><a href="morgan.html">Morgan</a></li>
+        <li><a href="miata.html">Miata</a></li>
+        <li><a href="espace-f1.html">Espace F1</a></li>
+        <li><a href="galeria.html" class="aktywny">Galeria</a></li>
+        <li><a href="ankieta.html">Ankieta</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main class="kontener">
+  <div class="ramka">
+    <h1>Galeria zdjęć</h1>
+
+    <div class="pokaz">
+      <div class="slajd">
+        <img src="media/maluch.webp" alt="Polski Fiat 126p "Maluch"">
+        <div class="podpis-slajdu">Polski Fiat 126p "Maluch"</div>
+      </div>
+      <div class="slajd">
+        <img src="media/multipla.jpg" alt="Fiat Multipla">
+        <div class="podpis-slajdu">Fiat Multipla</div>
+      </div>
+      <div class="slajd">
+        <img src="media/cinque.jpg" alt="Fiat Cinquecento">
+        <div class="podpis-slajdu">Fiat Cinquecento</div>
+      </div>
+      <div class="slajd">
+        <img src="media/peel.jpg" alt="Peel P50">
+        <div class="podpis-slajdu">Peel P50</div>
+      </div>
+      <div class="slajd">
+        <img src="media/morgan.jpg" alt="Morgan 3 Wheeler">
+        <div class="podpis-slajdu">Morgan 3 Wheeler</div>
+      </div>
+      <div class="slajd">
+        <img src="media/miata.webp" alt="Mazda MX-5 Miata">
+        <div class="podpis-slajdu">Mazda MX-5 Miata</div>
+      </div>
+      <div class="slajd">
+        <img src="media/espace.webp" alt="Renault Espace F1">
+        <div class="podpis-slajdu">Renault Espace F1</div>
+      </div>
+    </div>
+    <div class="kropki">
+      <span class="kropka" onclick="wybierzSlajd(1)"></span>
+      <span class="kropka" onclick="wybierzSlajd(2)"></span>
+      <span class="kropka" onclick="wybierzSlajd(3)"></span>
+      <span class="kropka" onclick="wybierzSlajd(4)"></span>
+      <span class="kropka" onclick="wybierzSlajd(5)"></span>
+      <span class="kropka" onclick="wybierzSlajd(6)"></span>
+      <span class="kropka" onclick="wybierzSlajd(7)"></span>
+    </div>
+  </div>
+
+  <div class="ramka">
+    <h2>Wszystkie zdjęcia</h2>
+    <p>Kliknij zdjęcie, żeby przejść do strony auta.</p>
+    <div class="miniatury">
+      <a href="maluch.html"><img src="media/maluch.webp" alt="Polski Fiat 126p "Maluch""></a>
+      <a href="multipla.html"><img src="media/multipla.jpg" alt="Fiat Multipla"></a>
+      <a href="cinquecento.html"><img src="media/cinque.jpg" alt="Fiat Cinquecento"></a>
+      <a href="peel-p50.html"><img src="media/peel.jpg" alt="Peel P50"></a>
+      <a href="morgan.html"><img src="media/morgan.jpg" alt="Morgan 3 Wheeler"></a>
+      <a href="miata.html"><img src="media/miata.webp" alt="Mazda MX-5 Miata"></a>
+      <a href="espace-f1.html"><img src="media/espace.webp" alt="Renault Espace F1"></a>
+    </div>
+  </div>
+</main>
+
+<footer>
+  <p>Filip Markiewicz 2tb | "7 cudów prawdziwej motoryzacji"</p>
+</footer>
+
+<script src="skrypt.js"></script>
+</body>
+</html>

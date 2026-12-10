@@ -1,0 +1,513 @@
+/* 7 cudów prawdziwej motoryzacji - style */
+
+body {
+  margin: 0;
+  font-family: Verdana, Arial, sans-serif;
+  font-size: 15px;
+  background-color: #eeeeee;
+  color: #222222;
+}
+
+h1 {
+  text-align: center;
+  font-size: 30px;
+}
+
+h2 {
+  font-size: 22px;
+  color: #b71c1c;
+}
+
+a {
+  color: #b71c1c;
+}
+
+img {
+  max-width: 100%;
+}
+
+.srodek {
+  text-align: center;
+}
+
+/* naglowek */
+header {
+  background-color: #333333;
+  color: white;
+  padding: 10px;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  color: white;
+  text-decoration: none;
+}
+
+.logo-tekst {
+  font-size: 20px;
+  margin-left: 10px;
+}
+
+.logo-tekst span {
+  display: block;
+  font-size: 12px;
+  color: #cccccc;
+}
+
+/* logo - autko z kręcącym się kołem */
+.auto {
+  position: relative;
+  width: 70px;
+  height: 40px;
+}
+
+.auto .karoseria {
+  position: absolute;
+  left: 4px;
+  bottom: 10px;
+  width: 62px;
+  height: 14px;
+  background-color: red;
+  border-radius: 8px 10px 4px 4px;
+}
+
+.auto .dach {
+  position: absolute;
+  left: 18px;
+  bottom: 24px;
+  width: 30px;
+  height: 12px;
+  background-color: red;
+  border-radius: 12px 12px 0 0;
+}
+
+.auto .kolo {
+  position: absolute;
+  bottom: 2px;
+  width: 14px;
+  height: 14px;
+  background-color: black;
+  border: 3px solid gray;
+  border-top-color: white;
+  border-radius: 50%;
+  animation: obrot 0.5s linear infinite;
+}
+
+.auto .kolo-przod {
+  right: 8px;
+}
+
+.auto .kolo-tyl {
+  left: 8px;
+}
+
+@keyframes obrot {
+  from { transform: rotate(0deg); }
+  to   { transform: rotate(360deg); }
+}
+
+/* menu */
+.gorny-pasek {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+nav ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+}
+
+nav li a {
+  display: block;
+  padding: 10px;
+  color: white;
+  text-decoration: none;
+  font-size: 14px;
+}
+
+nav li a:hover {
+  background-color: #555555;
+}
+
+nav li a.aktywny {
+  background-color: #b71c1c;
+}
+
+.przycisk-menu {
+  display: none;
+  background-color: #b71c1c;
+  color: white;
+  border: none;
+  padding: 8px 14px;
+  font-size: 16px;
+}
+
+/* zawartosc */
+.kontener {
+  max-width: 1300px;
+  margin: 0 auto;
+  padding: 15px;
+}
+
+.ramka {
+  background-color: white;
+  border: 1px solid #cccccc;
+  padding: 15px;
+  margin-bottom: 15px;
+}
+
+/* strona glowna - 3 kolumny */
+.uklad {
+  display: flex;
+  align-items: flex-start;
+}
+
+.boczny-lewy {
+  width: 230px;
+  margin-right: 15px;
+}
+
+.tresc {
+  flex: 1;
+}
+
+.boczny-prawy {
+  width: 260px;
+  margin-left: 15px;
+}
+
+.boczny-lewy h3,
+.boczny-prawy h3 {
+  margin-top: 0;
+  font-size: 17px;
+  border-bottom: 1px solid #cccccc;
+}
+
+.karty {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+}
+
+.karta {
+  width: 32%;
+  background-color: white;
+  border: 1px solid #cccccc;
+  margin-bottom: 15px;
+}
+
+.karta img {
+  width: 100%;
+  height: 160px;
+  object-fit: cover;
+}
+
+.karta .opis {
+  padding: 10px;
+}
+
+.karta h3 {
+  margin: 0;
+}
+
+.karta p {
+  font-size: 13px;
+}
+
+.guzik {
+  display: inline-block;
+  background-color: #b71c1c;
+  color: white;
+  padding: 6px 12px;
+  text-decoration: none;
+  font-size: 14px;
+  border: none;
+}
+
+/* tabele */
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th, td {
+  border: 1px solid #999999;
+  padding: 5px;
+  text-align: left;
+}
+
+th {
+  background-color: #dddddd;
+}
+
+.tabela-przewijana {
+  overflow-x: auto;
+}
+
+/* strona auta */
+.zdjecie-glowne {
+  display: block;
+  width: 100%;
+  max-width: 700px;
+  height: 400px;
+  object-fit: cover;
+  margin: 0 auto;
+}
+
+.podpis {
+  text-align: center;
+  font-size: 13px;
+  color: gray;
+}
+
+.spis {
+  background-color: #f5f5f5;
+  border: 1px solid #cccccc;
+  padding: 10px;
+}
+
+.do-gory {
+  display: block;
+  text-align: right;
+  font-size: 13px;
+}
+
+/* filmy */
+.film {
+  display: block;
+  width: 640px;
+  max-width: 100%;
+  margin: 0 auto;
+  border: 1px solid #999999;
+}
+
+.mapa {
+  width: 100%;
+  height: 350px;
+  border: 0;
+}
+
+.nawigacja-aut {
+  display: flex;
+  justify-content: space-between;
+}
+
+/* galeria */
+.pokaz {
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.slajd {
+  display: none;
+  animation: pojawianie 1.5s;
+}
+
+/* zdjecie w galerii powoli sie pojawia */
+@keyframes pojawianie {
+  from { opacity: 0.3; }
+  to   { opacity: 1; }
+}
+
+.slajd img {
+  width: 100%;
+  height: 450px;
+  object-fit: cover;
+  display: block;
+}
+
+.podpis-slajdu {
+  background-color: #333333;
+  color: white;
+  text-align: center;
+  padding: 5px;
+}
+
+.kropki {
+  text-align: center;
+  margin-top: 10px;
+}
+
+.kropka {
+  display: inline-block;
+  width: 12px;
+  height: 12px;
+  margin: 0 3px;
+  background-color: #bbbbbb;
+  border-radius: 50%;
+  cursor: pointer;
+}
+
+.kropka.aktywna {
+  background-color: #b71c1c;
+}
+
+.miniatury {
+  text-align: center;
+}
+
+.miniatury img {
+  width: 170px;
+  height: 120px;
+  object-fit: cover;
+  margin: 5px;
+  border: 1px solid #999999;
+}
+
+/* formularz */
+form {
+  max-width: 650px;
+  margin: 0 auto;
+}
+
+fieldset {
+  margin-bottom: 15px;
+}
+
+label {
+  display: block;
+  margin: 5px 0;
+}
+
+input[type="text"],
+input[type="number"],
+select {
+  width: 95%;
+  padding: 5px;
+  font-size: 15px;
+}
+
+.przyciski {
+  text-align: center;
+}
+
+/* stopka */
+footer {
+  background-color: #333333;
+  color: white;
+  text-align: center;
+  padding: 10px;
+  font-size: 13px;
+}
+
+/* tablet (600px - 1199px) */
+@media (min-width: 600px) and (max-width: 1199px) {
+  .gorny-pasek {
+    flex-direction: column;
+  }
+
+  nav ul {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .uklad {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .boczny-lewy,
+  .boczny-prawy {
+    width: auto;
+    margin: 0 0 15px 0;
+  }
+
+  .tresc {
+    width: 100%;
+  }
+
+  .karta {
+    width: 49%;
+  }
+
+  .zdjecie-glowne {
+    height: 320px;
+  }
+
+  .slajd img {
+    height: 360px;
+  }
+}
+
+/* telefon (ponizej 600px) */
+@media (max-width: 599px) {
+  body {
+    font-size: 14px;
+  }
+
+  h1 {
+    font-size: 24px;
+  }
+
+  h2 {
+    font-size: 20px;
+  }
+
+  .logo-tekst span {
+    display: none;
+  }
+
+  .gorny-pasek {
+    flex-wrap: wrap;
+  }
+
+  .przycisk-menu {
+    display: block;
+  }
+
+  nav {
+    width: 100%;
+  }
+
+  nav ul {
+    display: none;
+    flex-direction: column;
+  }
+
+  nav ul.otwarte {
+    display: flex;
+  }
+
+  .kontener {
+    padding: 5px;
+  }
+
+  .uklad {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .boczny-lewy {
+    display: none;
+  }
+
+  .boczny-prawy {
+    width: auto;
+    margin: 0 0 15px 0;
+  }
+
+  .karta {
+    width: 100%;
+  }
+
+  .zdjecie-glowne {
+    height: 220px;
+  }
+
+  .slajd img {
+    height: 240px;
+  }
+
+  .miniatury img {
+    width: 45%;
+    height: 100px;
+  }
+
+  .mapa {
+    height: 250px;
+  }
+}
